@@ -1,3 +1,4 @@
+![synapse](images/synapse_gif.gif)
 # Synapse 👓
 ## Русский
 
